@@ -26,6 +26,7 @@ outputs:
         - pip
       run:
         - python
+        - beartype >=0.22,<1
         - tqdm >=4.60,<5
         - pyyaml >=6,<7
         - pycgns-core >=6.3,<7
@@ -37,7 +38,8 @@ outputs:
       requires:
         - bash  # [unix]
         - pytest
-        - muscat-core >=2.5.2
+        - muscat-core >=2.6.0
+        - matplotlib-base >=3,<4
         - vtk
         - ipython
       imports:
@@ -66,7 +68,9 @@ outputs:
       run:
         - python
         - {{ pin_subpackage('plaid', exact=True) }}
-        - trame >=3.6,<4.0
+        - skrub >=0.10,<1
+        - trame >=4.0,<5.0
+        - trame-plotly >=3,<4
         - trame-vtk >=2.8,<3.0
         - trame-vuetify >=2.7,<4.0
         - vtk >=9.6.1

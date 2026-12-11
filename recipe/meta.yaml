@@ -1,4 +1,4 @@
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 
 package:
   name: plaid
@@ -6,11 +6,11 @@ package:
 
 source:
   url: https://github.com/PLAID-lib/plaid/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 7a1578d90f02571a23f439bf6109e9a3af00995059b1c36fb5f84ede28adc90c
+  sha256: 4cc0f39858bc084d2e44617c128c54094acacbf9f7a04f9b4a8ea2c33f96b6d1
 
 build:
-  number: 1
-  skip: true  # [py<311 or py>313]
+  number: 0
+  skip: true  # [py<311 or py>314]
 
 outputs:
   - name: plaid
@@ -37,7 +37,7 @@ outputs:
       requires:
         - bash  # [unix]
         - pytest
-        - muscat-core >=2.5.1
+        - muscat-core >=2.5.2
         - vtk
         - ipython
       imports:
